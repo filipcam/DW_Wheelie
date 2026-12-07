@@ -1,0 +1,12 @@
+resources: 
+  jobs: 
+   test_gold:
+    name: wheelie_test_gold
+    schedule:
+      quartz_cron_expression: "0 0 7 * * ?"
+      timezone_id: "Europe/Warsaw"
+    tasks:
+      - task_key: run_gold_tests
+        notebook_task:
+          notebook_path: ../31_test_gold.ipynb  
+
