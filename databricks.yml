@@ -1,0 +1,13 @@
+bundle:
+  name: dw_wheelie
+
+include:
+  - resources/*.yml
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      host: https://dbc-d1adc1d3-7ed7.cloud.databricks.com
+      profile: free
